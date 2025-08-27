@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calculo de ductos v1", "Calculo de ductos v1\Calculo de ductos v1.csproj", "{74736D5D-5D86-43EC-B114-A3949319D01F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calculo ductos", "Calculo ductos\Calculo ductos.csproj", "{1A121930-C70B-40DB-80DD-8D1D4D6A356A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{74736D5D-5D86-43EC-B114-A3949319D01F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74736D5D-5D86-43EC-B114-A3949319D01F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74736D5D-5D86-43EC-B114-A3949319D01F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74736D5D-5D86-43EC-B114-A3949319D01F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A121930-C70B-40DB-80DD-8D1D4D6A356A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A121930-C70B-40DB-80DD-8D1D4D6A356A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A121930-C70B-40DB-80DD-8D1D4D6A356A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A121930-C70B-40DB-80DD-8D1D4D6A356A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CF88C8B3-7091-456A-89E2-99303753055E}
+	EndGlobalSection
+EndGlobal

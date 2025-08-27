@@ -1,0 +1,39 @@
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.AssemblyInfoInputs.cache
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.AssemblyInfo.cs
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.csproj.CoreCompileInputs.cache
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo de ductos v1.exe
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo de ductos v1.deps.json
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo de ductos v1.runtimeconfig.json
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo de ductos v1.dll
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo de ductos v1.pdb
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo ductos.dll
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo ductos.pdb
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.csproj.AssemblyReference.cache
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo .F3662DE3.Up2Date
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.dll
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\refint\Calculo de ductos v1.dll
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.pdb
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.genruntimeconfig.cache
+C:\Users\RLAUREANO\source\repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\ref\Calculo de ductos v1.dll
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.csproj.AssemblyReference.cache
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo_de_ductos_v1.Resources.resources
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.csproj.GenerateResource.cache
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.AssemblyInfoInputs.cache
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.AssemblyInfo.cs
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.csproj.CoreCompileInputs.cache
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo de ductos v1.exe
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo de ductos v1.deps.json
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo de ductos v1.runtimeconfig.json
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo de ductos v1.dll
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo de ductos v1.pdb
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo ductos.dll
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\bin\Debug\net8.0\Calculo ductos.pdb
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo .F3662DE3.Up2Date
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.dll
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\refint\Calculo de ductos v1.dll
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.pdb
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\Calculo de ductos v1.genruntimeconfig.cache
+C:\Repos\Calculo de ductos v1\Calculo de ductos v1\obj\Debug\net8.0\ref\Calculo de ductos v1.dll
