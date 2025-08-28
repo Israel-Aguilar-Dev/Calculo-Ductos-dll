@@ -467,7 +467,7 @@ namespace Calculo_ductos.Context
         {
             var result = true;
             var list = stack.Reverse().ToList();
-            
+            list.RemoveAt(0);
             if (list.Count == 0) return true;
 
             for (int i = 0; i < list.Count - 1; i++)

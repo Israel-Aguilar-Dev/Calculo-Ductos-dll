@@ -5,6 +5,7 @@ C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\Calculo ductos.G
 C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\Calculo ductos.AssemblyInfoInputs.cache
 C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\Calculo ductos.AssemblyInfo.cs
 C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\Calculo ductos.csproj.CoreCompileInputs.cache
+C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\Calculo ductos.sourcelink.json
 C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\Calculo ductos.dll
 C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\refint\Calculo ductos.dll
 C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\Calculo ductos.pdb

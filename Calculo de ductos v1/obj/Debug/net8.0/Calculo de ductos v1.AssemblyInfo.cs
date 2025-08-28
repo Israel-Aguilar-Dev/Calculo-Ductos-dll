@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Calculo de ductos v1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac105bf09ce6fa7f1dc5a861e4998d295bb3065b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Calculo de ductos v1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Calculo de ductos v1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

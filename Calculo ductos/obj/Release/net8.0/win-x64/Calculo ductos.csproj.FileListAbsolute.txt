@@ -9,3 +9,4 @@ C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\win-x64\Calculo 
 C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\win-x64\refint\Calculo ductos.dll
 C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\win-x64\Calculo ductos.pdb
 C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\win-x64\ref\Calculo ductos.dll
+C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Release\net8.0\win-x64\Calculo ductos.sourcelink.json

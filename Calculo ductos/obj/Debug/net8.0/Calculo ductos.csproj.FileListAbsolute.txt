@@ -20,3 +20,4 @@ C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Debug\net8.0\Calculo ductos.dll
 C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Debug\net8.0\refint\Calculo ductos.dll
 C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Debug\net8.0\Calculo ductos.pdb
 C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Debug\net8.0\ref\Calculo ductos.dll
+C:\Repos\Calculo de ductos v1\Calculo ductos\obj\Debug\net8.0\Calculo ductos.sourcelink.json
